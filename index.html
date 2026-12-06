@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Тихан — пушистый друг</title>
+  <style>
+    :root {
+      --bg-color: #f4f6f8;
+      --card-bg: #ffffff;
+      --text-main: #333333;
+      --text-secondary: #777777;
+      --accent: #a0aec0;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 4rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-main);
+      border-left: 5px solid var(--accent);
+      padding-left: 1rem;
+    }
+
+    .about-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: start;
+      background: var(--card-bg);
+      padding: 2rem;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+
+    .about-img img {
+      width: 100%;
+      border-radius: var(--radius);
+      display: block;
+      object-fit: cover;
+    }
+
+    .about-text p {
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+    }
+
+    .about-text strong {
+      color: var(--text-main);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .gallery-item {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 0.8rem 1rem;
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .breed-info {
+      background: var(--card-bg);
+      padding: 2rem;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+      margin-top: 2rem;
+    }
+
+    .breed-info ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .breed-info li {
+      padding-left: 1rem;
+      margin-bottom: 0.6rem;
+      color: var(--text-secondary);
+      position: relative;
+    }
+
+    .breed-info li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding-top: 2rem;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .about-section {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Тихан</h1>
+    <p class="subtitle">Пушистый серый кот, который знает, где уютнее всего</p>
+  </header>
+
+  <main>
+    <section>
+      <div class="about-section">
+        <div class="about-img">
+          <!-- Главное фото: Тихан на террасе -->
+          <img src="images/tihan-deck.jpg.jpeg" alt="Тихан на террасе">
+        </div>
+        <div class="about-text">
+          <p><strong>Тихан</strong> — наш пушистый друг и главный ценитель комфорта. Он не гоняется по подоконникам и не устраивает забегов по стенам. Его философия — спокойствие и уют.</p>
+          <p>Любимые места Тихана — плетёная корзина и мягкий ковёр. На ковре он особенно любит лежать в позе «звёздочка»: раскинув лапки и полностью доверившись миру. Это его фирменный стиль отдыха.</p>
+          <p>Тихан — хайленд‑фолд (длинношёрстный шотландец). У него аккуратные прижатые ушки, округлая мордочка и невероятно мягкая шерсть. Он не навязчив: подойдёт, когда сам захочет, и будет мурчать ровно столько, сколько ему комфортно.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Галерея Тихана</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="images/tihan-basket.jpg" alt="Тихан в плетёной корзине">
+          <div class="gallery-caption">В плетёной корзине</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/tihan-curtains.jpg" alt="Тихан среди прозрачных штор">
+          <div class="gallery-caption">Среди прозрачных штор</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/tihan-deck.jpg" alt="Тихан на деревянной террасе">
+          <div class="gallery-caption">На деревянной террасе</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/tihan-rug.jpg" alt="Тихан на ковре">
+          <div class="gallery-caption">На ковре — поза «звёздочка»</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/tihan-glasses.jpg" alt="Тихан в очках">
+          <div class="gallery-caption">В очках — самый умный кот</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">О породе: хайленд‑фолд</h2>
+      <div class="breed-info">
+        <p style="color: var(--text-secondary); margin-bottom: 1.2rem;">
+          Хайленд‑фолды — это длинношёрстная версия шотландских вислоухих кошек. Они сочетают в себе милую внешность и спокойный характер.
+        </p>
+        <ul>
+          <li>Прижатые вперёд ушки — главная «визитка» породы.</li>
+          <li>Мягкая полудлинная шерсть, приятная на ощупь.</li>
+          <li>Округлая мордочка и большие выразительные глаза.</li>
+          <li>Спокойный темперамент: не склонны к резким всплескам активности.</li>
+          <li>Привязаны к людям, но ценят личное пространство.</li>
+        </ul>
+        <p style="margin-top: 1.2rem; color: var(--text-secondary);">
+          Уход за хайленд‑фолдом несложный, но регулярный: вычёсывание 1–2 раза в неделю, контроль питания и плановые визиты к ветеринару. Взамен вы получаете верного, уютного и очень фотогеничного друга.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Сайт про кота Тихана. Создано в VS Code.
+  </footer>
+</body>
+</html>
